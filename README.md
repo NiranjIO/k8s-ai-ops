@@ -45,7 +45,7 @@ graph TD
 ## 📋 Prerequisites
 
 Before you begin, ensure you have:
-1.  **A K8s Cluster:** (GKE, EKS, AKS, or Minikube).
+1.  **A K8s Cluster:** (GKE, EKS or Minikube).
 2.  **Gemini API Key:** Get it for free at [Google AI Studio](https://aistudio.google.com/).
 3.  **Webhook URL:** * **Teams:** Create a "Workflows" webhook in your channel.
     * **Slack:** Create an "Incoming Webhook" app.
@@ -56,7 +56,7 @@ Before you begin, ensure you have:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/k8s-ai-ops.git
+git clone https://github.com/NiranjanIO/k8s-ai-ops.git
 cd k8s-ai-ops
 ```
 
@@ -90,7 +90,6 @@ The bot is designed to be environment-aware. You can toggle cloud-specific logic
 | :--- | :--- | :--- |
 | **GCP** | `gcp` | Integrates with Google Artifact Registry & GKE events. |
 | **AWS** | `aws` | Uses `boto3` for EBS/ELB automated cleanup logic. |
-| **Azure** | `azure` | Uses Azure SDK for Managed Disk/Volume attachment fixes. |
 
 ---
 
@@ -98,7 +97,7 @@ The bot is designed to be environment-aware. You can toggle cloud-specific logic
 
 | Variable | Description | Default |
 | :--- | :--- | :--- |
-| `CLOUD_PROVIDER` | `gcp`, `aws`, or `azure` | `gcp` |
+| `CLOUD_PROVIDER` | `gcp` or `aws` | `gcp` |
 | `NOTIFY_PLATFORM` | `teams` or `slack` | `teams` |
 | `GEMINI_KEY` | API Key from Google AI Studio | (Required) |
 | `WEBHOOK_URL` | Endpoint for Teams/Slack | (Required) |
