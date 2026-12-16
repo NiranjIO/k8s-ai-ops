@@ -22,7 +22,7 @@ An intelligent, production-ready Kubernetes automation framework. This bot monit
 ## ✨ Features
 
 * **🧠 AI-Powered Troubleshooting:** Automatically extracts logs from crashing pods and uses Gemini 1.5 Flash to explain *why* it failed and *how* to fix it.
-* **☁️ Multi-Cloud Native:** Includes logic for **GCP**, **AWS**, and **Azure** resource management.
+* **☁️ Multi-Cloud Native:** Includes logic for **GCP**, **AWS** resource management.
 * **🛠️ ChatOps Integration:** Supports **MS Teams** (via Workflows) and **Slack** (via Webhooks).
 * **🔒 Secure by Design:** Uses Kubernetes RBAC and Secrets; supports Cloud Identity (Workload Identity/IRSA) to avoid hardcoded keys.
 * **🐳 Lightweight:** Packaged as a small Docker container using `python:slim`.
