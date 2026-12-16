@@ -56,7 +56,7 @@ Before you begin, ensure you have:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/NiranjanIO/k8s-ai-ops.git
+git clone https://github.com/NiranjIO/k8s-ai-ops.git
 cd k8s-ai-ops
 ```
 
